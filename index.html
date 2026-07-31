@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy National Girlfriend Day My Princess 🤍</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: linear-gradient(135deg, #ffe6ea 0%, #ffc0cb 50%, #ffe6fa 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px 15px;
+            color: #4a4a4a;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        /* Floating Hearts Animation Background */
+        .heart-bg {
+            position: fixed;
+            top: -10px;
+            color: #ff758f;
+            font-size: 20px;
+            user-select: none;
+            pointer-events: none;
+            animation: fall linear infinite;
+            z-index: 1;
+        }
+
+        @keyframes fall {
+            to {
+                transform: translateY(105vh) rotate(360deg);
+            }
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(8px);
+            max-width: 550px;
+            width: 100%;
+            padding: 35px 25px;
+            border-radius: 25px;
+            box-shadow: 0 15px 35px rgba(255, 117, 143, 0.25);
+            text-align: center;
+            border: 2px solid #fff;
+            position: relative;
+            z-index: 10;
+        }
+
+        .badge {
+            background: #ff4d6d;
+            color: white;
+            padding: 6px 18px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+            display: inline-block;
+            margin-bottom: 15px;
+            box-shadow: 0 4px 10px rgba(255, 77, 109, 0.3);
+        }
+
+        h1 {
+            color: #c9184a;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            line-height: 1.3;
+        }
+
+        /* Photo Container */
+        .photo-container {
+            position: relative;
+            width: 100%;
+            max-width: 320px;
+            margin: 0 auto 25px auto;
+        }
+
+        .photo-frame {
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+            border-radius: 20px;
+            border: 5px solid #fff;
+            box-shadow: 0 10px 25px rgba(201, 24, 74, 0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .photo-frame:hover {
+            transform: scale(1.02);
+        }
+
+        .photo-hint {
+            font-size: 0.8rem;
+            color: #888;
+            margin-top: -15px;
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+
+        /* Letter Box */
+        .letter-box {
+            background: #fff0f3;
+            border-left: 4px solid #ff4d6d;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: left;
+            font-size: 0.95rem;
+            line-height: 1.8;
+            color: #590d22;
+            box-shadow: inset 0 2px 5px rgba(0,0,0,0.02);
+            white-space: pre-line; /* Menyusun perenggan mengikut teks asal */
+        }
+
+        .footer-note {
+            margin-top: 25px;
+            font-size: 0.9rem;
+            color: #ff4d6d;
+            font-weight: 600;
+        }
+
+        /* Sparkle button */
+        .music-btn {
+            background: linear-gradient(45deg, #ff4d6d, #ff758f);
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 20px;
+            box-shadow: 0 5px 15px rgba(255, 77, 109, 0.4);
+            transition: 0.3s;
+        }
+
+        .music-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(255, 77, 109, 0.6);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Floating Background Hearts -->
+    <script>
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.classList.add('heart-bg');
+            heart.innerHTML = ['🌸', '💖', '✨', '🤍', '🌺'][Math.floor(Math.random() * 5)];
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = Math.random() * 3 + 3 + 's';
+            heart.style.fontSize = Math.random() * 15 + 15 + 'px';
+            document.body.appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 6000);
+        }
+        setInterval(createHeart, 400);
+    </script>
+
+    <div class="card">
+        <span class="badge">FOR MY PRETTY PRINCESS 🤍</span>
+        <h1>Happy National Girlfriend Day! ✨</h1>
+
+        <!-- RUANG GAMBAR GIRLFRIEND -->
+        <div class="photo-container">
+            <!-- Ganti pautan gambar (src) di bawah dengan pautan gambar girlfriend anda -->
+            <img class="photo-frame" id="gfPhoto" src="gambar-girlfriend.jpg" alt="My Love">
+        </div>
+
+        <!-- RUANG SURAT UNTUK DIA -->
+        <div class="letter-box">
+HALUU KESAYANGANNN BABYY , HAPPYY NATIONAL GIRLFRIEND DAYYY HIHIHIHI , SORRY LAMBATT BUATTT , BABYYY TAK TIDOO NII SEBAB BUAT SEMUA NI UNTUK CINTAA , WALAUPUN BABY BUSY MACAM MANA PUNN BABYY SENTIASAA RINDU CINTAAA , BABYY MINTA MAAF SEBAB TAK NAMPAK MACAM LELAKI LAINN YANG SELALU SPENT TIMEE SELALUU CHATT DENGAN GIRLFRIEND DIAAA , BABYY SELALU BUSYY KEKADANGG JAA CHAT DENGAN CINTAA SPENT TIME DENGAN CINTAA , TAPI BABY MAU CINTAA TAUU SATU BENDA YANG BABY SAYANGG SANGATT DENGANN CINTAAA , BABYY SELALU BEHARAP YANG RELATIONSHIP KITAA NII SAMAA SAMAA SAMPAIII SELAMANYAA SAMPAII KITAA KAWINN , BABY MINTA MAAFF YAHH SEGALA BAIK BURUKK BABYY SALAH BABYY KAT CINTAAA , AND BABY WANT TO SAY THANKYOUU FOR BEING THE BEST GIRLFRIEND IN THE WORLDDDDDD , TERIMA KASIH SEBAB NDA PERNA GIVE UP DENGAN BABYY , TERIMA KASIH SEBABB SELALUU ADA DENGAN BABYYY BILA BABY BUSYY , SUSAHHH , SENANGGG , SEDIHH , MARAHH , HAPPYYY , AND BABY PALING TAKUT BILA KENA TINGGAL SEBAB BABY SAYANG SANGAT DENGAN CINTAA , OKAYY LAA ITU JAA HIHI TAKTAUU NAK CAKAPP APAAA , YANG BABY TAUU CINTAAA THE BESTTT GIRLFRIENDD YANG BABY PERNAA JUMPAA , I LOVEEE YOUU SO MUCHHH MY PRETTYY PRINCESSSS🤍🤍🤍
+        </div>
+
+        <div class="footer-note">
+            Forever & Always With You 💕
+        </div>
+    </div>
+
+</body>
+</html>
